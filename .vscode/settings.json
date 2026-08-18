@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "EnemyAI.slnx"
+    "dotnet.defaultSolution": "Space Attack.slnx"
 }
